@@ -1,0 +1,11 @@
+requests
+python-dotenv
+ddgs
+beautifulsoup4
+lxml
+openpyxl
+pillow
+pyautogui
+pyperclip
+send2trash
+psutil

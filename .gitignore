@@ -1,0 +1,15 @@
+# секреты — никогда в git
+.env
+*.pem
+*.key
+
+# данные и личное: память, история, CRM, логи, профиль браузера, файлы из чата
+workspace/
+
+# старая версия и мусор
+_backup_old/
+__pycache__/
+*.pyc
+.vscode/
+meshy_output/
+lamp/
