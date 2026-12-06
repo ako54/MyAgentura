@@ -1,9 +1,25 @@
+# ядро
 requests
 python-dotenv
+numpy
+
+# интернет: поиск и разбор страниц
 ddgs
 beautifulsoup4
 lxml
+
+# документы: PDF, Word, Excel
+pypdf
+python-docx
 openpyxl
+
+# голосовые сообщения
+av
+
+# браузер: по умолчанию берёт установленный Edge; для BROWSER_CHANNEL= (пусто) — python -m playwright install chromium
+playwright
+
+# управление ПК
 pillow
 pyautogui
 pyperclip

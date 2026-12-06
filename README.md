@@ -1,5 +1,13 @@
 # БРЕЙН — локальный ИИ-агент (Ollama + gemma4:12b)
 
+## Установка
+1. Поставь [Ollama](https://ollama.com) и скачай модели: `ollama pull gemma4:12b` и `ollama pull bge-m3`.
+2. `pip install -r requirements.txt`
+3. Скопируй `.env.example` в `.env`, впиши `TG_TOKEN` (от @BotFather) и `TG_ALLOWED_IDS`
+   (свой ID пришлёт бот на команду `/id`).
+4. Браузер по умолчанию — установленный Edge. Если в `.env` указан `BROWSER_CHANNEL=` (пусто),
+   один раз выполни `python -m playwright install chromium`.
+
 Запуск:
 - **`run_bot.bat`** (или `python run_bot.py`) — Telegram-бот со сторожем: сам перезапускается при падении
   или зависании, поднимает Ollama, присылает в Telegram причину. Рекомендуемый способ.
